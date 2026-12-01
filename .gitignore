@@ -1,0 +1,24 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Credenciales y configuración local
+.env
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Reportes y artefactos de Playwright
+reports/
+test-results/
+playwright-report/
+.playwright-mcp/
+
+# IDE y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
